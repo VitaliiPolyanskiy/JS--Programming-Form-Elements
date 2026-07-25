@@ -1,10 +1,10 @@
 ﻿<!DOCTYPE html>
 
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<html lang="uk" xmlns="http://www.w3.org/1999/xhtml">
 
 <head>
   <meta charset="utf-8" />
-  <title>Текстовые поля</title>
+  <title>Обробка подій текстового поля</title>
   <style>
     #text_1 {
       border: 1px solid #888888;
@@ -16,7 +16,7 @@
 <body>
   <form name="testform1">
     Текст:
-    <input type="text" name="text_1" id="text_1" value="Some text..." />
+    <input type="text" name="text_1" id="text_1" value="Деякий текст..." />
     <input type="button" value="Ok" onclick="go()" /><br />
     <textarea rows="5" cols="40" name="message"></textarea>
     <div id="block"></div>
@@ -25,8 +25,8 @@
     let div = document.getElementById("block");
 
     function go() {
-      alert("Value: " + document.forms["testform1"].elements["text_1"].value);
-      alert("Value: " + testform1.text_1.value);
+      alert("Значення: " + document.forms["testform1"].elements["text_1"].value);
+      alert("Значення: " + testform1.text_1.value);
     }
     function onfocus(event) {
       this.style.border = "2px inset #DDDDDD";

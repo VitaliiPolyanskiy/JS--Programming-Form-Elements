@@ -1,14 +1,14 @@
 ﻿<!DOCTYPE html>
 
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<html lang="uk" xmlns="http://www.w3.org/1999/xhtml">
 
 <head>
   <meta charset="utf-8" />
-  <title>Переключатели</title>
+  <title>Кнопки. Перемикачі. Обробка подій</title>
 </head>
 
 <body>
-  <h3>Сделайте свой выбор</h3>
+  <h3>Зробіть свій вибір</h3>
   <form name="form1">
     <input type="radio" name="languages" value="C#" /> C#<br />
     <input type="radio" name="languages" value="Java" /> Java<br />
@@ -18,14 +18,14 @@
     <input type="radio" name="languages" value="PHP" /> PHP<br />
     <input type="radio" name="languages" value="TypeScript" />
     TypeScript<br /><br />
-    <input type="submit" value="Выбрать" onClick="choose(event)" />
+    <input type="submit" value="Обрати" onClick="choose(event)" />
   </form>
   <div id="block"></div>
   <script>
     function onclick(e) {
       let div = document.getElementById("block");
       let language = e.target.value;
-      div.textContent = "Вы выбрали: " + language;
+      div.textContent = "Ви обрали: " + language;
     }
 
     function choose(e) {
@@ -34,8 +34,8 @@
         if (form1.languages[i].checked) break;
       }
       if (i < form1.languages.length)
-        alert("Выбран язык: " + form1.languages[i].value);
-      else alert("Сделайте ваш выбор!");
+        alert("Обрано мову: " + form1.languages[i].value);
+      else alert("Зробіть ваш вибір!");
       e.preventDefault();
     }
 
